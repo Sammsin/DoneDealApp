@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">App</string>
+    <string name="unselected">You must select an option</string>
+    <string name="errorCase">Error</string>
+    <string name="welcome">Welcome</string>
+    <string name="page_choice">What Page would you like to go to :</string>
+    <string name="car">Car</string>
+    <string name="bike">Bike</string>
+    <string name="other">Other</string>
+    <string name="go">GO</string>
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="price">Price</string>
+    <string name="textview">TextView</string>
+
+    <string-array name="cars">
+        <item>Chevrolet Camaro 1989</item>
+        <item>Chevrolet Corvette Chevrolet Corvette Stingray 19</item>
+        <item>2013 VW Beetle</item>
+        <item>1989 Porsche 944</item>
+    </string-array>
+    <string-array name="carPrice">
+        <item>€21,000</item>
+        <item>€19,995</item>
+        <item>€9,950</item>
+        <item>€16,950</item>
+    </string-array>
+    <string-array name="carDescription">
+        <item>This is similar to the car BumbleBee transforms into in Transformers 1</item>
+        <item>This is similar to the car SideSwipe becomes</item>
+        <item>This is similar to the car BumbleBee is based off in the animated show</item>
+        <item>This is the type of car that CliffJumper turns into</item>
+    </string-array>
+    <string-array name ="CarWebsites">
+        <item>https://www.donedeal.ie/cars-for-sale/chevrolet-camaro-1989/35215477</item>
+        <item>https://www.donedeal.ie/cars-for-sale/chevrolet-corvette-chevrolet-corvette-stingray-19/34807613</item>
+        <item>https://www.donedeal.ie/cars-for-sale/2013-vw-beetle-1-2-tsi-near-mint/35202520</item>
+        <item>https://www.donedeal.ie/vintagecars-for-sale/1989-porsche-944-2-7/32762837</item>
+    </string-array>
+
+    <string-array name="bikes">
+        <item>Kawasaki ZR-7</item>
+        <item>Honda CBR</item>
+        <item>KTM SX</item>
+        <item>BMW R1150gs</item>
+    </string-array>
+    <string-array name="bikePrice">
+        <item>€1,650</item>
+        <item>€2,250</item>
+        <item>€1,100</item>
+        <item>€3,350</item>
+    </string-array>
+    <string-array name="bikeDescription">
+        <item>2001 738cc</item>
+        <item>1995 900cc</item>
+        <item>2006 60cc</item>
+        <item>2000 1.2litre</item>
+    </string-array>
+    <string-array name="bikesWebsites">
+        <item>https://www.donedeal.ie/motorbikes-for-sale/kawasaki-zr-7-motorbike/35293687</item>
+        <item>https://www.donedeal.ie/motorbikes-for-sale/motorbike/35262455</item>
+        <item>https://www.donedeal.ie/motorbikes-for-sale/motorbike/35042968</item>
+        <item>https://www.donedeal.ie/vintagebikes-for-sale/motorbike/35309137</item>
+    </string-array>
+
+
+    <string-array name="other">
+        <item>Livestock Truck</item>
+        <item>NIU KQi3 Pro Electric Kick Scooter</item>
+        <item>Peugeot partner professional</item>
+    </string-array>
+    <string-array name="otherPrice">
+        <item>£6,300</item>
+        <item>€600</item>
+        <item>£2,950</item>
+    </string-array>
+    <string-array name="otherDescription">
+        <item>2004 Iveco Manual 5 Speed 7.5 Ton</item>
+        <item>Range: 50km , Top speed: 32km Max , weight: 110kg</item>
+        <item>2016 1.6ltr MPV</item>
+    </string-array>
+
+    <string-array name="OtherWebsites">
+        <item>https://www.donedeal.ie/othermotor-for-sale/livestock-truck/35438604</item>
+        <item>https://www.donedeal.ie/electric-scooters-for-sale/niu-kqi3-pro-electric-kick-scooter/35452460?campaign=3</item>
+        <item>https://www.donedeal.ie/commercials-for-sale/late-2016-peugeot-partner-professional-no-vat/35421484?campaign=3</item>
+    </string-array>
+
+</resources>
